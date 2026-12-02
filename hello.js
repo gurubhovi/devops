@@ -1,1 +1,1 @@
-console.log("guru";
+console.log("guru");
